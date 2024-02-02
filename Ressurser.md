@@ -1,7 +1,14 @@
 ### Nyheter
+
+| Ukentlig nyhetsbrev | https://aibrews.com/ |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
 - Ukentlig nyhetsbrev med relevante AI nyheter:
 
-https://aibrews.com/
+
 
 - Subreddit for AI:
 
