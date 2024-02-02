@@ -1,14 +1,10 @@
-Alle seksjoner er representert med følgende faste medlemmer:
-
-
-
-
+_Alle seksjoner er representert med følgende faste medlemmer:_
 
 
 **Leder**
 - Wouter (IT)
 
-### IT
+**IT**
 - Stein Arild
 - Stig
 - Mats
