@@ -1,3 +1,5 @@
+Tips til info om AI. Legg til dine favoritter!
+
 | Nyheter |  |
 |---|---|
 | Ukentlig nyhetsbrev | https://aibrews.com/ |
