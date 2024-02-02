@@ -1,5 +1,3 @@
-### Nyheter
-
 | Nyheter |  |
 |---|---|
 | Ukentlig nyhetsbrev | https://aibrews.com/ |
