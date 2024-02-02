@@ -3,5 +3,6 @@
 
 https://aibrews.com/
 
+- Subreddit for AI:
 
-- Subreddit for AI: https://www.reddit.com/r/artificial/
+https://www.reddit.com/r/artificial/
