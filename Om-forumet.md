@@ -1,19 +1,23 @@
 Alle seksjoner er representert med følgende faste medlemmer:
 
 
-### Leder
-Wouter (IT)
+
+
+
+
+**Leder**
+- Wouter (IT)
 
 ### IT
-Stein Arild
-Stig
-Mats
+- Stein Arild
+- Stig
+- Mats
 
-### Kart og naturmangfold
-Knut Anders
+**Kart og naturmangfold**
+- Knut Anders
 
-### Artskunnskap
-Josh
+**Artskunnskap**
+- Josh
 
-### Formidling
-Linda
+**Formidling**
+- Linda
