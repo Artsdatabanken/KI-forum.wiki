@@ -1,13 +1,18 @@
-Tips til info om AI. Legg til dine favoritter!
+
 
 ## Nyheter
+
+Tips til info om AI. Legg til dine favoritter!
+
 | Hva | Hvor  |
 | --- | --- |
 | Ukentlig nyhetsbrev | https://aibrews.com/ |
 | Subreddit for AI | https://www.reddit.com/r/artificial |
 
 
-## LLM til møtereferat: Wouters erfaringer
+## LLM til møtereferat
+
+Wouters erfaringer med automatiske referater basert på whisper-transcripts av møter (som er fulle av feil, det må modellen tåle).
 
 | Modell | Erfaring  |
 | --- | --- |
