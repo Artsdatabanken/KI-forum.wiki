@@ -1,14 +1,12 @@
 ## Møtereferat: Artsorakel og AI-strategi
 
+
+
 **Dato:** 2024‐04‐24
 
-**Deltakere:** 
-* Wouter (møteleder)
-* Pernille
-* Stein
-* Mats
-* Knut Anders
-* Linda
+**Sted:** Lundefuglen
+
+**Tilstede:** Stein, Linda, Mats, Pernille, Wouter, Knut
 
 `Dette møtereferatet ble skrevet ved supervised hjelp av Gemini 1.5 Pro 128k (hos poe.com), basert på et transkript av opptaket, skrevet av whisper (lokalt)`
 
