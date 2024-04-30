@@ -12,7 +12,7 @@ Tips til info om AI. Legg til dine favoritter!
 
 ## LLM til møtereferat
 
-Wouters erfaringer med automatiske referater basert på whisper-transcripts av møter (som er fulle av feil, det må modellen tåle).
+Wouters erfaringer med automatiske referater basert på (lokale) whisper-transcripts av møter (som er fulle av feil, det må modellen tåle).
 
 | Modell | Erfaring  |
 | --- | --- |
