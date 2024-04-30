@@ -1,7 +1,8 @@
 Tips til info om AI. Legg til dine favoritter!
 
 ## Nyheter
-
+| Nyhter |  |
+| --- | --- |
 | Ukentlig nyhetsbrev | https://aibrews.com/ |
 | Subreddit for AI | https://www.reddit.com/r/artificial |
 
