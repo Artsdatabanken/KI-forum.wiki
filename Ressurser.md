@@ -11,6 +11,7 @@ Tips til info om AI. Legg til dine favoritter!
 
 | Modell | Erfaring  |
 | --- | --- |
+| Gemini-1.5-Pro-128k | Imponerende, litt redigering men mindre veiledning enn ChatGPT 4 |
 | ChatGPT 4 | Gjør en ok jobb, trenger litt veiledning |
 | Claude-instant-100k | Får med seg det viktigste, men hallusinerer for mye |
 | Mixtral8x22b-Inst-FW | Ubrukelig, kom i en loop og sa samme om og om igjen |
