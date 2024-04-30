@@ -82,6 +82,6 @@ Stein informerte om et møte med Havforskningsinstituttet (HI) angående datadel
 ## Action points:
 
 * Wouter reviderer utkastet til AI-policy basert på diskusjonen. 
-* Policyen deles med AI-gruppen for videre diskusjon. Dette kan det jobbes videre med i to-tall per tema
+* Policyen deles med AI-gruppen for videre diskusjon. Dette kan det jobbes videre med i mindre grupper per tema
 * Artsdatabanken vurderer behovet for en overordnet AI-strategi. 
 * Wouter følger opp samarbeidet med HI
